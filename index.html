@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohak Bhatnagar Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE occasion: a filmmaker's showreel page for an ad and production contact
+   IDEA a kirana shelf packet: indigo, chilli red, haldi yellow, like the Jadugar pack in the first film
+   PICTURE the three films themselves, playable, laid out as one reel strip at equal height
+   COLOUR indigo field for the reel, white paper below, chilli red for roles, haldi for small highlights
+   TYPE Anton for names and titles, Instrument Sans for text
+   LAYOUT laptop: name across the top, reel strip beneath full width; phone: name, landscape film, two vertical films side by side */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1122);--ink:light-dark(#14172a,#eef0f7);--mute:light-dark(#545a72,#a7adc4);--line:light-dark(#dcdfe8,#2a3050);--indigo:#1f2d6b;--indigo2:#16214f;--red:#d93a26;--haldi:#f2b705;--card:light-dark(#f3f4f8,#161a31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+p{margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--indigo);color:#f6f2ea;padding-bottom:clamp(20px,3vw,40px)}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.head h1{font-size:clamp(56px,9vw,120px);line-height:.92}
+.head h1 span{color:var(--haldi)}
+.intro{font-size:17px;max-width:34em;color:#e4e3ef}
+.intro b{color:#fff;font-weight:600}
+.contact{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:14px;font-size:15px;color:#cdd0e6}
+.contact span{white-space:nowrap}
+.contact a{color:#fff;text-decoration-color:var(--haldi);text-underline-offset:3px}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="top band">
+  <div class="wrap head">
+    <h1>Mohak<br><span>Bhatnagar</span></h1>
+    <div>
+      <p class="intro"><b>Creative Strategist and AI Production Manager at Projekt Vibe, Gurgaon.</b> I find the angle, write the script and make the film. Engineer by training. Most of my films are built with AI, but the product and its logo always come from real photos.</p>
+      <div class="contact">
+        <span><a href="mailto:mohak.seven7@gmail.com">mohak.seven7@gmail.com</a></span>
+        <span>+91 79873 52299</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.reel{background:var(--indigo);color:#f6f2ea;padding-top:0}
+.strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,3.16fr);gap:clamp(10px,1.4vw,18px);align-items:start}
+.film video{display:block;width:100%;height:auto;border-radius:10px;background:#0b1030;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.film.v video{aspect-ratio:9/16}
+.film.h video{aspect-ratio:16/9}
+.film h3{font-size:clamp(22px,2.2vw,30px);margin:14px 0 4px;color:#fff}
+.film .brand{font-size:14px;color:var(--haldi);font-weight:600}
+.film p{font-size:15px;color:#dcdbe9;margin-top:6px;max-width:40em}
+.film .role{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;background:var(--red);color:#fff;padding:3px 9px;border-radius:4px}
+.wide{grid-column:3;grid-row:1}
+@media(max-width:820px){.strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.wide{grid-column:1/-1;grid-row:1}}
+@media(max-width:420px){.film p{font-size:14px}}
+</style>
+<section class="reel band" id="films" aria-label="Films">
+  <div class="wrap strip">
+    <article class="film v">
+      <video src="media/bhootni.mp4" poster="media/bhootni.jpg" controls playsinline preload="metadata"></video>
+      <div class="brand">Jadugar Detergent · 30 sec</div>
+      <h3>Bhootni</h3>
+      <p>A family hides under the razai while a ghost walks their haveli. Then Mum puts her phone torch on the ghost's saree, because it's whiter than anything she owns. The bhootni takes it as a compliment.</p>
+      <span class="role">Spec ad · script and AI film</span>
+    </article>
+    <article class="film v">
+      <video src="media/gully-labs.mp4" poster="media/gully-labs.jpg" controls playsinline preload="metadata"></video>
+      <div class="brand">Gully Labs · 15 sec</div>
+      <h3>Spec ad 01</h3>
+      <p>Handmade Indian sneakers, shot like the gully they're named after. Fisheye, chai stall, a tennis ball kicked back without looking.</p>
+      <span class="role">Spec ad · script and AI film</span>
+    </article>
+    <article class="film h wide">
+      <video src="media/no-drug-like-comedy.mp4" poster="media/no-drug-like-comedy.jpg" controls playsinline preload="metadata"></video>
+      <div class="brand">My own series · 30 sec</div>
+      <h3>No Drug Like Comedy</h3>
+      <p>The work I do for myself. I made up a quote, then recommend comedies I'd hand to anyone, starting with Raising Arizona and Seven Psychopaths. I wrote and shot it, and I'm the one on camera.</p>
+      <span class="role">Personal · written and shot by me</span>
+    </article>
+  </div>
+</section>
+
+<style>
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin-bottom:22px}
+.sec-h h2{font-size:clamp(34px,4.4vw,52px)}
+.sec-h p{color:var(--mute);max-width:36em}
+.clients{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.c{padding:18px 20px 22px 0;border-bottom:1px solid var(--line)}
+.c:not(:nth-child(3n+1)){padding-left:20px;border-left:1px solid var(--line)}
+.c h3{font-size:26px}
+.c .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--red);margin:6px 0 6px}
+.c p{font-size:15.5px}
+@media(max-width:820px){.clients{grid-template-columns:repeat(2,minmax(0,1fr))}.c:not(:nth-child(3n+1)){padding-left:0;border-left:0}.c:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}}
+@media(max-width:520px){.clients{grid-template-columns:minmax(0,1fr)}.c:nth-child(even){padding-left:0;border-left:0}}
+</style>
+<section class="band" id="clients">
+  <div class="wrap">
+    <div class="sec-h"><h2>Client work at Projekt Vibe</h2><p>Since September 2026. Scripts and AI production for brands and creators, plus the agency's own Instagram.</p></div>
+    <div class="clients">
+      <div class="c"><h3>LECREC</h3><span class="tag">Campaign, approved</span><p>"The ones nobody clapped for." Four creators name a win nobody noticed, then pick their stone dial.</p></div>
+      <div class="c"><h3>Puma Speedcat</h3><span class="tag">AI ad</span><p>A daylight chase through Colaba. Two men run after a girl, and it's the Speedcats they want. They leave the bag.</p></div>
+      <div class="c"><h3>Fraganote, La Fleur</h3><span class="tag">AI ad</span><p>A slow perfume film. Nature sounds, close textures, an ASMR pace.</p></div>
+      <div class="c"><h3>Crocs India</h3><span class="tag">Campaign, in progress</span><p>Valentine's Day 2027 ideas for the Heart Bag and Jibbitz, built with their team.</p></div>
+      <div class="c"><h3>Poze by Sonata</h3><span class="tag">Creator reels</span><p>Reel concepts for a Gen Z sneaker creator. Everything has to work with a phone on a tripod and two wireless mics.</p></div>
+      <div class="c"><h3>Cunin</h3><span class="tag">Always-on reels</span><p>Offbeat 10 to 15 second reels for @staycunin.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.specs-band{background:var(--card)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}
+.s{padding:16px 0 18px;border-top:1px solid var(--line)}
+.s .b{font-size:14px;font-weight:700;color:var(--red)}
+.s h3{font-size:22px;margin:3px 0 6px}
+.s p{font-size:15px;color:var(--ink)}
+@media(max-width:820px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.specs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band specs-band" id="scripts">
+  <div class="wrap">
+    <div class="sec-h"><h2>Spec scripts</h2><p>Ads nobody asked for, written as if they had. Each one is my way into a brand I'd like to work with. Scripts and storyboards on request.</p></div>
+    <div class="specs">
+      <div class="s"><div class="b">OPPO Reno16</div><h3>The Reading Room</h3><p>Every book in a college library hides a candid photo. The boy with the wired earphones was shooting all along. Then it turns out the girl was too.</p></div>
+      <div class="s"><div class="b">Gully Labs</div><h3>KAAPI</h3><p>A fisheye gully montage in Bitter Black that ends at a filter coffee stall. "No sugar. Strong."</p></div>
+      <div class="s"><div class="b">SuperYou</div><h3>Mehmaanon ke liye</h3><p>A 1996 TV ad played straight. Mum hides the protein wafers for guests. Papa wants them at 4pm.</p></div>
+      <div class="s"><div class="b">H&amp;M</div><h3>Mon to Sat</h3><p>One blazer, two lives. A wall of tiles flips to show the office look, then the Saturday one.</p></div>
+      <div class="s"><div class="b">Acko</div><h3>Bheed</h3><p>A one-inch dent pulls a full roadside crowd. The claim gets filed in two taps and the crowd feels cheated.</p></div>
+      <div class="s"><div class="b">Fieldwrks</div><h3>Tolo</h3><p>A girl asks the sabziwala to weigh her backpack. It comes in lighter than her water bottle.</p></div>
+      <div class="s"><div class="b">Lenskart</div><h3>Glass walls</h3><p>People keep walking into glass walls they can't see. Ends on: get your eyes checked.</p></div>
+      <div class="s"><div class="b">Subko Coffee</div><h3>Subcontinent Quest</h3><p>A 9999-in-1 game cartridge that turns real. Every level is a place Subko actually buys its coffee from.</p></div>
+      <div class="s"><div class="b">The Whole Truth</div><h3>Kasam</h3><p>A protein bar is sworn in as a witness. Its partner film, Disclaimer, has a man reading an ingredients list at mutual fund ad speed.</p></div>
+      <div class="s"><div class="b">H.I.M</div><h3>Raid</h3><p>A Bollywood raid film parody for desi men, with the product in every scene.</p></div>
+      <div class="s"><div class="b">YouTube short</div><h3>Origins</h3><p>Why rhythm got wired into us, told as a hunt. "Music didn't emerge from evolved brains. Evolved brains emerged from music."</p></div>
+      <div class="s"><div class="b">Projekt Vibe</div><h3>The office series</h3><p>A one-minute mockumentary set inside the agency. Four characters, written to run as long as people keep watching.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:8px}
+.route::before{content:"";position:absolute;left:10px;right:10px;top:10px;height:3px;background:var(--indigo)}
+.st{position:relative;padding-top:34px}
+.st::before{content:"";position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;background:var(--bg);border:4px solid var(--indigo)}
+.st:last-child::before{background:var(--red);border-color:var(--red)}
+.st h3{font-size:22px;margin-bottom:6px}
+.st p{font-size:15px;color:var(--mute)}
+:root[data-theme=dark] .route::before,:root[data-theme=dark] .st:not(:last-child)::before{border-color:#7d8de0}
+:root[data-theme=dark] .route::before{background:#7d8de0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .route::before{background:#7d8de0}:root:not([data-theme=light]) .st:not(:last-child)::before{border-color:#7d8de0}}
+@media(max-width:820px){.route{grid-template-columns:minmax(0,1fr);gap:0}.route::before{left:10px;right:auto;top:10px;bottom:10px;width:3px;height:auto}.st{padding:0 0 22px 42px}}
+</style>
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="sec-h"><h2>How a film gets made</h2><p>The angle comes before the idea, and the idea comes before any prompt.</p></div>
+    <div class="route">
+      <div class="st"><h3>Read the customer</h3><p>Reviews, comments, forums. Their exact words, written down as they said them.</p></div>
+      <div class="st"><h3>Find the gap</h3><p>What every brand in the category says, and what buyers still complain about.</p></div>
+      <div class="st"><h3>Pick one angle</h3><p>One line, plus a guess about the audience that the ad can prove wrong.</p></div>
+      <div class="st"><h3>Write the beats</h3><p>Hook, problem, product, proof, CTA. The idea goes down in two lines before the script.</p></div>
+      <div class="st"><h3>Make it</h3><p>AI builds the world. Product shots and logos stay real, and the foley gets recorded on my phone.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.panel{border-top:2px solid var(--ink);padding-top:18px}
+.panel h2{font-size:clamp(30px,3.4vw,42px);margin-bottom:12px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 32px;margin:6px 0 14px}
+.fg b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,5vw,56px);line-height:1;color:var(--red)}
+.fg span{font-size:14px;color:var(--mute)}
+.panel ul{margin:0;padding-left:18px}
+.panel li{margin:6px 0;font-size:15.5px}
+.panel li b{font-weight:600}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="before" style="padding-top:0">
+  <div class="wrap two">
+    <div class="panel">
+      <h2>Before this: Amrutam</h2>
+      <p style="color:var(--mute);margin-bottom:8px">Ayurvedic wellness brand, Gwalior. January to August 2026, Founder's Office first, then full-time content and AI video.</p>
+      <div class="figs">
+        <div class="fg"><b>50+</b><span>AI videos produced</span></div>
+        <div class="fg"><b>30+</b><span>branded videos edited</span></div>
+      </div>
+      <ul>
+        <li>Product and e-commerce films, several every week</li>
+        <li>Instagram carousels for Amrutam Global</li>
+        <li>An ingredient film for Nari Sondarya Malt in a hard tungsten, single-light look</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h2>The kit, and three rules</h2>
+      <p style="margin-bottom:12px">Higgsfield (Soul ID for faces, Nano Banana for start frames), Kling, Seedance, Veo. Edit and grade in DaVinci Resolve and Final Cut Pro.</p>
+      <ul>
+        <li><b>The product stays real.</b> A model once printed NIKE on our Gully Labs soles. Logos and packs now come from real photos, every time.</li>
+        <li><b>The prompt matches the frame.</b> If the start frame faces camera and the prompt says "from behind", the model redraws the shoes.</li>
+        <li><b>Faces need flaws.</b> Pores, a mole, flyaway hair, a smudge on the glasses. And never a real person's face as reference.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--indigo2);color:#f6f2ea}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.foot h2{font-size:clamp(38px,5.6vw,72px)}
+.foot h2 span{color:var(--haldi)}
+.foot .contact{margin-top:0}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <h2>Happy to show<br><span>the rest.</span></h2>
+    <div>
+      <p style="color:#cdd0e6;margin-bottom:6px">Mohak Bhatnagar · Creative Strategist and AI Production</p>
+      <div class="contact">
+        <span><a href="mailto:mohak.seven7@gmail.com">mohak.seven7@gmail.com</a></span>
+        <span>+91 79873 52299</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const vids=[...document.querySelectorAll('video')];
+  vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>{if(o!==v&&!o.paused)o.pause()})));
+}
+</script>
+</body>
+</html>
